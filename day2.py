@@ -23,28 +23,24 @@ name = "deepsona"
 age = 29
 address = "kathmandu"
 
-output = f'my name is {name} and my age is {age} and address is {address}'
+output = f"my name is {name} and my age is {age} and address is {address}"
 print(output)
 
-#condition
-if(1==1):
+# condition
+if 1 == 1:
     print("this is true condition")
-elif("test"!="hello"):
+elif "test" != "hello":
     print("this is str compare")
 else:
     print("this is else condition")
 
 
 percentage = 79.38
-if(percentage>80):
+if percentage > 80:
     print("Distinction")
-elif(percentage>60):
+elif percentage > 60:
     print("First Division")
-elif(percentage>40):
-   print("Second Division")
+elif percentage > 40:
+    print("Second Division")
 else:
-    print("Fail")           
-    
-
-
-
+    print("Fail")
